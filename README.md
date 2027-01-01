@@ -18,7 +18,7 @@ Building full-stack web apps with the **MERN Stack** and strengthening my founda
 
 ### 🚀 About Me
 
-- 🎓 **CSE Student** at **GCETT,B** focused on software engineering fundamentals and clean code
+- 🎓 **CSE Student** at **Government College of Engineering and Textile Technology, Berhampore (GCETT,B)** focused on software engineering fundamentals and clean code
 - 💻 **Core Languages:** `C` · `Java` · `Python`
 - 🌐 **Full-Stack Web:** `MongoDB` · `Express.js` · `React` · `Node.js` (MERN Stack)
 - 🗄️ **Data & Systems:** Relational Databases (`DBMS`), `SQL`, and backend API design
