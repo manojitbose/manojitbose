@@ -19,9 +19,10 @@ Building full-stack web apps with the **MERN Stack** and strengthening my founda
 ### 🚀 About Me
 
 - 🎓 **CSE Student** at **Government College of Engineering and Textile Technology, Berhampore (GCETT,B)** focused on software engineering fundamentals and clean code
-- 💻 **Core Languages:** `C` · `Java` · `Python`
-- 🌐 **Full-Stack Web:** `MongoDB` · `Express.js` · `React` · `Node.js` (MERN Stack)
+- 💻 **Core Languages:** `C` · `Java` · `Python` · `PHP` · `JavaScript`
+- 🌐 **Web & Full-Stack:** `HTML5` · `CSS3` · `MongoDB` · `Express.js` · `React` · `Node.js` (MERN Stack)
 - 🗄️ **Data & Systems:** Relational Databases (`DBMS`), `SQL`, and backend API design
+- 🛠️ **Tools & Workflow:** `Antigravity` · `VS Code` · `XAMPP` · `Git` & `GitHub`
 - 🌱 **Currently Exploring:** Full-stack project architecture, REST APIs, and Data Structures & Algorithms
 
 ---
@@ -30,11 +31,14 @@ Building full-stack web apps with the **MERN Stack** and strengthening my founda
 
 <div align="center">
 
-#### Languages
+#### Languages & Web
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 #### MERN Stack & Databases
@@ -44,9 +48,11 @@ Building full-stack web apps with the **MERN Stack** and strengthening my founda
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
 #### Tools & Environment
+![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 </div>
 
@@ -56,7 +62,7 @@ Building full-stack web apps with the **MERN Stack** and strengthening my founda
 
 | Area | What I'm Building | Stack |
 | :--- | :--- | :--- |
-| 🌐 **Full-Stack Web** | End-to-end MERN applications with auth & REST APIs | `MongoDB` `Express` `React` `Node.js` |
+| 🌐 **Full-Stack Web** | End-to-end web apps with MERN, PHP & responsive UIs | `HTML5` `CSS3` `JS` `PHP` `MERN` |
 | 🗄️ **Database Design** | Normalized schemas, complex queries & ER modeling | `SQL` `DBMS` |
 | ⚡ **Core Programming** | Problem solving, OOP & algorithmic thinking | `C` `Java` `Python` |
 
